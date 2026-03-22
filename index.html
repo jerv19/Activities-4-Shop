@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Modern Shop</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #f8f9fa;
+    }
+
+    .card {
+      transition: transform 0.3s, box-shadow 0.3s;
+      border: none;
+      border-radius: 10px;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      height: 200px;
+      object-fit: cover;
+      border-top-left-radius: 10px;
+      border-top-right-radius: 10px;
+    }
+
+    .navbar-brand {
+      font-weight: bold;
+      font-size: 1.5rem;
+    }
+
+    footer {
+      margin-top: 50px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3">
+  <div class="container">
+    <a class="navbar-brand" href="#">ModernShop</a>
+    <ul class="navbar-nav ms-auto">
+      <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+      <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+      <li class="nav-item"><a class="nav-link" href="#order">Order</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="bg-primary text-white text-center p-5">
+  <h1>Welcome to ModernShop</h1>
+  <p>Shop the best products at great prices</p>
+</div>
+
+<!-- PRODUCTS -->
+<div class="container my-5" id="products">
+  <h2 class="text-center mb-5">Our Products</h2>
+  <div class="row g-4">
+
+    <!-- Product 1 -->
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1512499617640-c2f999098c01" class="card-img-top">
+        <div class="card-body text-center">
+          <h5>Headphones</h5>
+          <p class="text-success fw-bold">$50</p>
+          <button class="btn btn-outline-primary w-100">Buy Now</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8" class="card-img-top">
+        <div class="card-body text-center">
+          <h5>Laptop</h5>
+          <p class="text-success fw-bold">$800</p>
+          <button class="btn btn-outline-primary w-100">Buy Now</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9" class="card-img-top">
+        <div class="card-body text-center">
+          <h5>Smartphone</h5>
+          <p class="text-success fw-bold">$400</p>
+          <button class="btn btn-outline-primary w-100">Buy Now</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ORDER FORM -->
+<div class="container my-5" id="order">
+  <h2 class="text-center mb-4">Place Your Order</h2>
+
+  <div class="card p-4 shadow-sm">
+    <form>
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <label class="form-label">Name</label>
+          <input type="text" class="form-control" placeholder="Enter your name">
+        </div>
+
+        <div class="col-md-6 mb-3">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-control" placeholder="Enter your email">
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Select Product</label>
+        <select class="form-select">
+          <option>Headphones</option>
+          <option>Laptop</option>
+          <option>Smartphone</option>
+        </select>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Quantity</label>
+        <input type="number" class="form-control" min="1" value="1">
+      </div>
+
+      <button class="btn btn-success w-100">Submit Order</button>
+    </form>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center p-3">
+  <p></p>
+</footer>
+
+</body>
+</html>
